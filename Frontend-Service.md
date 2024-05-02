@@ -1,4 +1,4 @@
-# Frontend Service Overview
+## Frontend Service Overview
 
 The Frontend Service of our real estate platform provides a dynamic and fully responsive user interface, designed to ensure optimal usability across various devices including desktops, tablets, and smartphones. This service is the primary point of interaction for users engaging with the application's diverse features.
 
