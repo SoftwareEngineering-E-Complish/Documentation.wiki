@@ -9,7 +9,7 @@
   - [Service Manager](Service-Manager)
   - [Property Images](Property-Images)
   - [Frontend Service](frontend-Service)
-    - [Frontend technologies](technologies)
-    - [Setting up the service](technologies)
+    - [Frontend technologies](Frontend-Technologies)
+    - [Setting up the service](How-To-Start-The-Service)
 
 ...
