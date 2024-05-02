@@ -10,8 +10,15 @@ This project is structured around five core services, each catering to specific 
 
 5. **[[Frontend Service]] :** The visual interface of the project, providing a user-friendly experience that allows interaction with the system’s features. It integrates closely with the backend services to display data and respond to user inputs effectively.
 
+Additionally, the project includes:
+
+6. **[[Property Images Service]]**: Microservice designed for handling image hosting on S3. This service manages the storage, retrieval, and maintenance of property images, enhancing the real estate listings with visual data.
+
+7. **PosGis Database**: Extension for the PostgreSQL relational database system, designed to manage geospatial data efficiently. It enhances PostgreSQL with support for geographic objects, allowing it to perform location queries, store maps, and handle spatial data types through SQL. It is used for supporting the persistence of data and for handling the maps feature effectively.
+
+
 ![Unbenanntes Diagramm-3 drawio](https://github.com/SoftwareEngineering-E-Complish/Documentation/assets/85879403/243b111a-7c52-401b-8151-9b80c040549b)
 
-Additionally, the project includes a **[[Property Images Service]]**, a microservice designed for handling image hosting on S3. This service manages the storage, retrieval, and maintenance of property images, enhancing the real estate listings with visual data.
+
 
 The diagram below provides a detailed overview of these components and their interactions, illustrating the comprehensive architecture of the project.
