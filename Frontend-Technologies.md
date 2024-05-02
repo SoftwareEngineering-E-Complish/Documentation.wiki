@@ -1,1 +1,0 @@
-explain which technologies are used 
