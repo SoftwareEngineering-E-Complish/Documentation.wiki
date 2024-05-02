@@ -19,7 +19,7 @@ Our real estate platform's frontend utilizes a robust stack of modern web techno
 ## Emotion
 - A library designed for writing css styles with JavaScript.
 - Used in our project to write CSS that's scoped to individual components, enhancing both performance and maintainability.
-- Get familiar with Emotion [here](https://emotion.sh/docs/introduction)
+- Get familiar with Emotion [here](https://emotion.sh/docs/introduction).
 
 ## Material-UI (@mui/material)
 - Offers a wide range of pre-designed material components that are both attractive and functional, accelerating the development process and maintaining consistency across the application.
@@ -27,16 +27,16 @@ Our real estate platform's frontend utilizes a robust stack of modern web techno
 
 ## FontAwesome
 - A popular icon toolkit that has been integrated into our project through React-friendly libraries to provide scalable and customizable icons across the user interface.
-- Get started with Font Awesome [here](https://docs.fontawesome.com)
+- Get started with Font Awesome [here](https://docs.fontawesome.com).
 
 ## Google Maps API
 - Integrated via `google-map-react`, a component to render Google Maps in React applications.
 - Used to display the search results as an interactive map and pinpoint properties, enhancing the user's search and visualization experience.
-- Get an overview about the google maps api for developers [here](https://developers.google.com/maps/documentation/javascript/react-map?hl=de)
+- Get an overview about the google maps api for developers [here](https://developers.google.com/maps/documentation/javascript/react-map?hl=de).
 
 ## Axios
 - A promise-based HTTP client for making requests to backend services, used to fetch or submit data asynchronously. Requests are sent to the service manager
-- Get started with Axios [here](https://axios-http.com/docs/intro)
+- Get started with Axios [here](https://axios-http.com/docs/intro).
 
 ## Other Utilities
 - **React Router Dom**: Manages navigation and routing in our React applications without the need for page reloads.
