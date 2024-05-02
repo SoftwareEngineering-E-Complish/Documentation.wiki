@@ -2,8 +2,8 @@
 - [Architecture](Architecture)
 - Services
   - [LLM Service](LLM-Service)
-    - [API Documentation](API-Documentation-LLM-Service)
-    - [Setup and Installation](Setup-Installation-LLM-Service)
+    - [LLM technologies](LLM-Technologies)
+    - [Setup and Installation](How-to-Start-the-llm-Service)
   - [Inventory Service](Inventory-Service)
   - [User Service](User-Service)
   - [Service Manager](Service-Manager)
