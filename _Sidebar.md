@@ -5,6 +5,8 @@
     - [LLM technologies](LLM-Technologies)
     - [Setup and Installation](How-to-Start-the-llm-Service)
   - [Inventory Service](Inventory-Service)
+    - [Inventory technologies](Inventory-Technologies)
+    - [Setting up the service](Getting-started-inventory)
   - [User Service](User-Service)
   - [Service Manager](Service-Manager)
   - [Property Images](Property-Images)
