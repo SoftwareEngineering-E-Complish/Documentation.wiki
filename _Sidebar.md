@@ -13,6 +13,7 @@
     - [Setting up the service](user-service-Getting-started)
     - [Endpoints](Endpoints)
   - [Service Manager](Service-Manager)
+    - [Service Manager technologies](service-manager-Technologies)
   - [Property Images](Property-Images)
   - [Frontend Service](frontend-Service)
     - [Frontend technologies](Frontend-Technologies)
