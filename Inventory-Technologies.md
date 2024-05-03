@@ -1,5 +1,3 @@
-## Technologies
-
 The Inventory Service leverages a carefully selected suite of technologies, each contributing uniquely to the application's architecture and operational efficiency:
 
 ### FastAPI
