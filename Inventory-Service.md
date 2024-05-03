@@ -9,6 +9,8 @@ The Inventory Service functions as a core backend component of our real estate p
 - **Pagination of Results**: To enhance user experience, especially when dealing with large sets of data, the service implements efficient pagination techniques. This ensures that users can navigate through search results smoothly and intuitively, accessing a manageable number of properties per page.
 - **Interest Management**: A robust feature of the Inventory Service is its ability to manage user interests. Users can declare or revoke their interest in specific properties through dedicated endpoints. This system not only tracks user preferences but also facilitates potential transaction opportunities by notifying property owners of interested parties.
 
+You can find an overview about all available endpoints [here](Inventory-Endpoints).
+
 ## Key Technologies
 
 For a detailed overview of the technologies that empower the Inventory Service, enhancing its functionality and performance, visit [Inventory Technologies](inventory-technologies).
