@@ -9,7 +9,7 @@
     - [Setting up the service](Getting-started-inventory)
   - [User Service](User-Service)
     - [User Service technologies](User-service-Technologies)
-    - [Setting up the service](Getting-started-user-service)
+    - [Setting up the service](user-service-Getting-started)
     - [Endpoints](Endpoints)
   - [Service Manager](Service-Manager)
   - [Property Images](Property-Images)
