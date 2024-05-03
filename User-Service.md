@@ -12,6 +12,8 @@ The User Service operates through a series of RESTful endpoints that facilitate 
 - **Session Management**: Manages user sessions by providing tokens for authentication and handling token refresh processes.
 - **Security**: Implements robust security measures to protect user data and prevent unauthorized access. This includes integrating with AWS Cognito for handling user credentials and session tokens securely.
 
+You can get an overview about the available endpoints [here](Endpoints).
+
 ## Key Technologies
 
 For a detailed overview of the technologies used in the User Service, enhancing its functionality and security, visit [User Service Technologies](user-service-technologies).
