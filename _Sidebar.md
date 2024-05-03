@@ -1,3 +1,4 @@
+- [Home](wiki)
 - [Getting started](wiki)
 - [Architecture](Architecture)
 - Services
