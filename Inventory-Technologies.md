@@ -25,3 +25,8 @@ The Inventory Service leverages a carefully selected suite of technologies, each
 ### Psycopg2
 - As the PostgreSQL adapter for Python, Psycopg2 enables direct database connections and execution of SQL operations, seamlessly integrating PostgreSQL’s robust capabilities with our Python-based backend.
 - Learn how to use Psycopg2  [here](https://www.psycopg.org/docs/).
+
+### SpringDoc OpenAPI
+- Facilitates API documentation and UI generation. This tool automatically generates and serves dynamic API documentation in a UI format, making it easier for developers to understand and interact with the User Service's endpoints.
+- Learn more about SpringDoc OpenAPI  [here](https://springdoc.org/).
+
