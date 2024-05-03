@@ -7,6 +7,7 @@
   - [Inventory Service](Inventory-Service)
     - [Inventory technologies](Inventory-Technologies)
     - [Setting up the service](Getting-started-inventory)
+    - [Inventory Endpoints](Inventory-Endpoints)
   - [User Service](User-Service)
     - [User Service technologies](User-service-Technologies)
     - [Setting up the service](user-service-Getting-started)
