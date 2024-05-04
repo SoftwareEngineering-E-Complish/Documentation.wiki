@@ -25,7 +25,7 @@ The User Service employs a variety of modern technologies to manage user data se
 - Learn more about SpringDoc OpenAPI  [here](https://springdoc.org/).
 
 ### PostgreSQL
-- Used as the primary database to store user-related data that does not fit within AWS Cognito's scope, such as application-specific user preferences or settings.
+- Used as the primary database to store user-related data that does not fit within AWS Cognito's scope, such as user uploaded properties and statistics.
 - Explore PostgreSQL  [here](https://www.postgresql.org/).
 
 Each of these technologies plays a pivotal role in ensuring that the User Service operates efficiently and securely, managing user interactions on our platform effectively.
