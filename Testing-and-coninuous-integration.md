@@ -1,1 +1,6 @@
-# Continious Integration
+# Testing
+Our testing strategy was that we implemented unit tests for each service component. These tests focused on testing the individual components to ensure that the services work as intended. In a further step, we created an integration test to test if the service communicates properly with the others.
+
+
+# Workflow
+Our workflow is structured in the following way: In the first step, we analyze the code with SonarCloud. We use SonarCloud to increase the code quality and find security issues. Then we run the unit tests of the services and then the integration tests. If we were to run it in production, we would afterward add a deployment step which is not implemented yet.
