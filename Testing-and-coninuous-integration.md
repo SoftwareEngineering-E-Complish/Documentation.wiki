@@ -3,4 +3,4 @@ Our testing strategy was that we implemented unit tests for each service compone
 
 
 # Workflow
-Our workflow is structured in the following way: In the first step, we analyze the code with SonarCloud. We use SonarCloud to increase the code quality and find security issues, by looking at the code smalls and security hotspots we improved the code quality and fixed some bugs. Then we run the unit tests of the services and then the integration tests. If we were to run it in production, we would afterward add a deployment step which is not implemented yet.
+Our workflow is structured in the following way: In the first step, we analyze the code with SonarCloud. We use SonarCloud to increase the code quality and find security issues, by fixing code smells, security hotspots and bugs found by SonarCloud we improved the code quality and fixed some bugs. Then we run the unit tests of the services and then the integration tests. If we were to run it in production, we would afterward add a deployment step which is not implemented yet.
